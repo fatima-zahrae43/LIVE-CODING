@@ -1,0 +1,24 @@
+
+ [
+
+ [
+'id'=> 1,
+'titre' => 'StagePro',
+'description' => 'Un site pour découvrir et trouver des stages facilement.',
+'statut'=>'térmeni'
+ ],
+ [
+'id'=> 2,
+'titre' => 'HobbyBuddy',
+'description' => 'Une plateforme pour trouver des partenaires de loisirs.',
+'statut'=>'en cours'
+],
+
+[
+'id'=> 3,
+'titre' => 'Mon portfolio',
+'description' => 'Une page web personnelle pour présenter mes compétences.',
+'statut'=>'térmeni'
+] 
+
+];
